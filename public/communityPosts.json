@@ -1,0 +1,120 @@
+[
+  {
+    "id": 1,
+    "user": {
+      "name": "Sarah Johnson",
+      "avatar": "https://i.pravatar.cc/150?img=5"
+    },
+    "image": "https://images.unsplash.com/photo-1618336753974-aae8e04506aa?w=800",
+    "caption": "Finally completed my first edition Pokémon collection after months of searching!",
+    "category": "Trading Cards",
+    "likes": 324,
+    "comments": 28,
+    "date": "2 hours ago"
+  },
+  {
+    "id": 2,
+    "user": {
+      "name": "David Lee",
+      "avatar": "https://i.pravatar.cc/150?img=8"
+    },
+    "image": "https://images.unsplash.com/photo-1610375461246-83df859d849d?w=800",
+    "caption": "Found this rare silver coin at a weekend antique market. Couldn't believe my luck!",
+    "category": "Coins",
+    "likes": 187,
+    "comments": 16,
+    "date": "5 hours ago"
+  },
+  {
+    "id": 3,
+    "user": {
+      "name": "Emily Brown",
+      "avatar": "https://i.pravatar.cc/150?img=10"
+    },
+    "image": "https://images.unsplash.com/photo-1608889825205-eebdb9fc5806?w=800",
+    "caption": "Spent three weekends building this LEGO castle. Totally worth it!",
+    "category": "LEGO",
+    "likes": 451,
+    "comments": 63,
+    "date": "1 day ago"
+  },
+  {
+    "id": 4,
+    "user": {
+      "name": "Michael Wilson",
+      "avatar": "https://i.pravatar.cc/150?img=12"
+    },
+    "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800",
+    "caption": "My favorite Marvel comic finally arrived in mint condition!",
+    "category": "Comics",
+    "likes": 298,
+    "comments": 35,
+    "date": "Yesterday"
+  },
+  {
+    "id": 5,
+    "user": {
+      "name": "Sophia Martinez",
+      "avatar": "https://i.pravatar.cc/150?img=15"
+    },
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800",
+    "caption": "Added this limited-edition action figure to my shelf today.",
+    "category": "Figures",
+    "likes": 215,
+    "comments": 22,
+    "date": "2 days ago"
+  },
+  {
+    "id": 6,
+    "user": {
+      "name": "James Carter",
+      "avatar": "https://i.pravatar.cc/150?img=18"
+    },
+    "image": "https://images.unsplash.com/photo-1511884642898-4c92249e20b6?w=800",
+    "caption": "A beautiful vintage stamp from the 1950s joined my collection.",
+    "category": "Stamps",
+    "likes": 164,
+    "comments": 11,
+    "date": "3 days ago"
+  },
+  {
+    "id": 7,
+    "user": {
+      "name": "Olivia Harris",
+      "avatar": "https://i.pravatar.cc/150?img=20"
+    },
+    "image": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800",
+    "caption": "Scored this classic vinyl record in excellent condition!",
+    "category": "Vinyl Records",
+    "likes": 279,
+    "comments": 29,
+    "date": "4 days ago"
+  },
+  {
+    "id": 8,
+    "user": {
+      "name": "Daniel Moore",
+      "avatar": "https://i.pravatar.cc/150?img=22"
+    },
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800",
+    "caption": "My newest die-cast car model looks amazing in the display cabinet.",
+    "category": "Die-cast Cars",
+    "likes": 196,
+    "comments": 18,
+    "date": "5 days ago"
+  },
+  {
+    "id": 9,
+    "user": {
+      "name": "Emma Taylor",
+      "avatar": "https://i.pravatar.cc/150?img=24"
+    },
+    "image": "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=800",
+    "caption": "Finally got the rare Funko Pop I've been chasing for months!",
+    "category": "Figures",
+    "likes": 389,
+    "comments": 47,
+    "date": "1 week ago"
+  }
+  
+]
